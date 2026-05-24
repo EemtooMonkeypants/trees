@@ -1,0 +1,19 @@
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.left = None
+        self.right = None
+root = Node('A')
+root.left = Node('B')
+root.right = Node('C')
+root.left.left = Node('D')
+root.left.right = Node('E')
+root.right.left = Node('F')
+root.right.right = Node('G')
+print(root.data)
+print(root.left.data)
+print(root.right.data)
+print(root.left.left.data)
+print(root.left.right.data)
+print(root.right.left.data)
+print(root.right.right.data)
